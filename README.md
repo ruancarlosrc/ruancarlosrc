@@ -28,7 +28,7 @@ My focus is on **defensive security** — monitoring, detecting, and responding 
 
 - 🎯 **Goal:** Junior SOC Analyst role
 - 🔵 **Focus area:** Blue Team — SIEM, log analysis, Active Directory, vulnerability management
-- 🌐 **Languages:** Portuguese (native) · English (advanced) · Russian (learning)
+- 🌐 **Languages:** Portuguese (native) · English (intermediary) · Russian (learning)
 - 📍 Brazil
 
 ---
@@ -65,9 +65,9 @@ My focus is on **defensive security** — monitoring, detecting, and responding 
 |-----|-----------------|--------|
 | **Active Directory Home Lab** (Josh Madakor) | AD DS setup, OU/GPO management, account lockout policy, security auditing via Event Viewer & PowerShell | ✅ Complete |
 | **Vulnerability Management with Nessus Essentials** | Unauthenticated vs authenticated scans, CVSS scoring, remediation workflow | ✅ Complete |
-| **File Integrity Monitoring (FIM) with PowerShell** | Hash-based change detection, alerting logic | 🔄 In Progress |
-| **Active Directory Project 2024** (Josh Madakor, Parts 1–4) | AD rebuild with structured documentation | 🔄 In Progress |
-| **Azure Sentinel SIEM Lab** | KQL queries, incident response, alert rules | 🗓️ Planned |
+| **File Integrity Monitoring (FIM) with PowerShell** | Hash-based change detection, alerting logic | ✅ Complete |
+| **Active Directory Project 2024** (Josh Madakor, Parts 1–4) | AD rebuild with structured documentation | 🗓️ Planned |
+| **Azure Sentinel SIEM Lab** | KQL queries, incident response, alert rules | ✅ Complete |
 
 ---
 
